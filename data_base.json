@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "title": "Dark Knight",
+        "author": "Fathy Abderabbo",
+        "category": "Action",
+        "status": 1
+    },
+    {
+        "id": 2,
+        "title": "Python",
+        "author": "Ahmed Ali",
+        "category": "Programming",
+        "status": 1
+    } , 
+
+    { 
+        "id": 3,
+        "title": "Love island",
+        "author": "Joe Rogan",
+        "category": "Romantic",
+        "status": 1
+
+    } , 
+    {
+        "id": 4,
+        "title": "Mixed Martial Art",
+        "author": "John Jones",
+        "category": "Sports",
+        "status": 1  
+    }
+]

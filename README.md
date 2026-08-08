@@ -42,12 +42,12 @@ The librarian can:
 
 ### 💾 Persistent Book Storage
 
-The project uses a `books.json` file to store the library's books.
+The project uses a `data_base.json` file to store the library's books.
 
 When the application starts:
 
 ```text
-books.json
+data_base.json
     ↓
 load_books()
     ↓
@@ -317,7 +317,7 @@ load_books()
 The function reads:
 
 ```text
-books.json
+data_base.json
 ```
 
 and converts the JSON data into `Book` objects.
@@ -464,7 +464,7 @@ The application starts by loading the books:
               load_books()
                     │
                     ▼
-               books.json
+               data_base.json
                     │
                     ▼
                Books_list
@@ -559,7 +559,7 @@ The book's status is then changed:
 and the updated library state can be saved to:
 
 ```text
-books.json
+data_base.json
 ```
 
 When the program is started again, `load_books()` restores the book with its saved status.
@@ -602,7 +602,7 @@ Run:
 python main.py
 ```
 
-Make sure `books.json` is available in the expected project directory.
+Make sure `data_base.json` is available in the expected project directory.
 
 ---
 

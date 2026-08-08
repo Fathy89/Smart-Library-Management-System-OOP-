@@ -68,7 +68,6 @@ This means that the library data is preserved between program executions.
 Library-Management-System/
 │
 ├── models.py
-├── api.py
 ├── main.py
 ├── books.json
 └── README.md
@@ -91,10 +90,9 @@ load_books()
 save_books()
 ```
 
----
 
-### `api.py`
 
+### `main.py`
 Contains application configuration such as the admin name and password.
 
 Example:
@@ -103,11 +101,6 @@ Example:
 ADMIN_NAME = "Admin"
 ADMIN_PASSWORD = "1234"
 ```
-
----
-
-### `main.py`
-
 The entry point of the application.
 
 It handles:
@@ -122,7 +115,7 @@ It handles:
 
 ---
 
-### `books.json`
+### `data_base.json`
 
 Stores the books persistently in JSON format.
 

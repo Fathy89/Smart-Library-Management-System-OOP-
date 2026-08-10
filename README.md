@@ -494,7 +494,8 @@ The application starts by loading the books:
 1. Borrow Book
 2. Return Book
 3. Show Borrowed Books
-4. Exit
+4. Show All Books
+5. Exit
 ```
 
 Teachers have the same basic operations but can borrow up to 5 books.
@@ -533,7 +534,8 @@ Enter ID: 101
 1. Borrow Book
 2. Return Book
 3. Show Borrowed Books
-4. Exit
+4. Show All Books
+5. Exit
 
 Enter Your Choice: 1
 
